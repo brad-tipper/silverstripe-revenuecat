@@ -25,3 +25,10 @@ Only:
 BradTipper\ServiceDesk\Admin\SupportAdmin:
   managed_models:
     - BradTipper\RevenueCat\Model\RevenueCatEvent
+---
+Name: revenuecat-classname-remapping
+---
+# Rows written before the namespace moves keep the old class names; dev/build rewrites them.
+SilverStripe\Dev\Command\DbBuild:
+  classname_value_remapping:
+    'BradTipper\AppBackend\Model\RevenueCatEvent': 'BradTipper\RevenueCat\Model\RevenueCatEvent'
