@@ -1,15 +1,15 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Account;
+namespace BradTipper\RevenueCat\Account;
 
 use BradTipper\RestfulFramework\AppConfig;
 use BradTipper\RestfulFramework\Api\ApiController;
 use BradTipper\RestfulFramework\Api\ApiException;
 use Ramsey\Uuid\Uuid;
 use BradTipper\RestfulFramework\Auth\ApiMemberExtension;
-use BradTipper\RestfulFramework\Model\RevenueCatEvent;
-use BradTipper\RestfulFramework\OpenApi\Spec;
-use BradTipper\RestfulFramework\Support\RevenueCatNotifications;
+use BradTipper\RevenueCat\Model\RevenueCatEvent;
+use BradTipper\OpenApiExport\Spec;
+use BradTipper\RevenueCat\Support\RevenueCatNotifications;
 use SilverStripe\Control\HTTPRequest;
 use SilverStripe\Core\Config\Configurable;
 use SilverStripe\Core\Environment;

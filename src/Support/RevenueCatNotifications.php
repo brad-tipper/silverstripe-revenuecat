@@ -1,8 +1,9 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Support;
+namespace BradTipper\RevenueCat\Support;
 
 use BradTipper\RestfulFramework\AppConfig;
+use BradTipper\RestfulFramework\Support\Notifications;
 use SilverStripe\Security\Member;
 
 /** Subscription emails, driven by RevenueCat webhook events. Never throws. */

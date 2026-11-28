@@ -1,6 +1,6 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Model;
+namespace BradTipper\RevenueCat\Model;
 
 use SilverStripe\ORM\DataObject;
 

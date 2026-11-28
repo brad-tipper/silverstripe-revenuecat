@@ -4,13 +4,13 @@ After: '#restful-framework-routes'
 ---
 SilverStripe\Control\Director:
   rules:
-    'api/v1/webhooks/revenuecat': BradTipper\RestfulFramework\Account\RevenueCatWebhookController
+    'api/v1/webhooks/revenuecat': BradTipper\RevenueCat\Account\RevenueCatWebhookController
 
 SilverStripe\Security\Member:
   extensions:
-    - BradTipper\RestfulFramework\Admin\MemberBillingExtension
+    - BradTipper\RevenueCat\Admin\MemberBillingExtension
 
-BradTipper\RestfulFramework\Account\RevenueCatWebhookController:
+BradTipper\RevenueCat\Account\RevenueCatWebhookController:
   environment: PRODUCTION
   sandbox_tester_emails: []
   entitlement_ids:
@@ -19,9 +19,9 @@ BradTipper\RestfulFramework\Account\RevenueCatWebhookController:
 ---
 Name: revenuecat-service-desk
 Only:
-  classexists: 'BradTipper\RestfulFramework\Admin\SupportAdmin'
+  classexists: 'BradTipper\ServiceDesk\Admin\SupportAdmin'
 ---
 # Show the subscription events next to contact messages and feedback when the service desk is installed.
-BradTipper\RestfulFramework\Admin\SupportAdmin:
+BradTipper\ServiceDesk\Admin\SupportAdmin:
   managed_models:
-    - BradTipper\RestfulFramework\Model\RevenueCatEvent
+    - BradTipper\RevenueCat\Model\RevenueCatEvent
