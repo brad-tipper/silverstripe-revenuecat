@@ -25,7 +25,7 @@ BradTipper\RestfulFramework\AppConfig:
   revenuecat_project_id: '...'
   subscription_path: '/settings/subscription'   # link used in emails
 
-BradTipper\RestfulFramework\Account\RevenueCatWebhookController:
+BradTipper\RevenueCat\Account\RevenueCatWebhookController:
   environment: PRODUCTION
   # Reviewers and testers: their SANDBOX events count even in production.
   # The accounts must already exist.

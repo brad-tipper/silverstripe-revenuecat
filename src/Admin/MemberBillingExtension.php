@@ -1,10 +1,10 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Admin;
+namespace BradTipper\RevenueCat\Admin;
 
 use BradTipper\RestfulFramework\AppConfig;
 use BradTipper\RestfulFramework\Auth\ApiMemberExtension;
-use BradTipper\RestfulFramework\Model\RevenueCatEvent;
+use BradTipper\RevenueCat\Model\RevenueCatEvent;
 use SilverStripe\Core\Environment;
 use SilverStripe\Core\Extension;
 use SilverStripe\Forms\FieldList;
