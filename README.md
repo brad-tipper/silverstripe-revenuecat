@@ -1,3 +1,5 @@
+> **Beta:** this repo is considered beta and should not be used in production.
+
 # silverstripe-revenuecat
 
 RevenueCat subscriptions for apps built on `silverstripe-restful-framework`.
